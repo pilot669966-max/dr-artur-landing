@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 520" width="240" height="520" role="img" aria-label="Схема тела сзади">
+  <title>Схема тела сзади</title>
+  <g fill="#dbe4ee">
+    <ellipse cx="120" cy="54" rx="30" ry="38"/>
+    <rect x="106" y="86" width="28" height="26" rx="10"/>
+    <path d="M92 122 Q120 108 148 122 L162 152 L152 218 Q146 248 150 276 L152 302 L88 302 L90 276 Q94 248 88 218 L78 152 Z"/>
+    <circle cx="53" cy="320" r="13"/>
+    <circle cx="187" cy="320" r="13"/>
+    <ellipse cx="94" cy="488" rx="26" ry="12"/>
+    <ellipse cx="146" cy="488" rx="26" ry="12"/>
+  </g>
+  <g fill="none" stroke="#dbe4ee" stroke-linecap="round">
+    <path d="M76 148 C 62 192 54 244 53 308" stroke-width="26"/>
+    <path d="M164 148 C 178 192 186 244 187 308" stroke-width="26"/>
+    <path d="M100 296 C 96 344 94 396 96 462" stroke-width="38"/>
+    <path d="M140 296 C 144 344 146 396 144 462" stroke-width="38"/>
+  </g>
+  <path d="M88 140 Q120 128 152 140 L148 250 Q136 268 120 268 Q104 268 92 250 Z" fill="#1e3a5f" fill-opacity="0.82"/>
+  <path d="M120 150 L120 262" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 9" fill="none"/>
+</svg>

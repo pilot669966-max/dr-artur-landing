@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="2380" viewBox="0 0 390 2380" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <style>
+      .bg { fill: #f1f5f9; }
+      .sec { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .dark { fill: #1e293b; }
+      .accent { fill: #1e3a5f; }
+      .title { fill: #0f172a; font-size: 20px; font-weight: 700; }
+      .h1 { fill: #0f172a; font-size: 30px; font-weight: 800; }
+      .lbl { fill: #334155; font-size: 13px; }
+      .muted { fill: #64748b; font-size: 11px; }
+      .btn-t { fill: #ffffff; font-size: 14px; font-weight: 700; }
+      .ph { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+      .line { fill: #e2e8f0; }
+      .zone { fill: #ffffff; stroke: #1e3a5f; stroke-width: 1.5; }
+      .zone-t { fill: #1e3a5f; font-size: 13px; font-weight: 700; }
+      .num { fill: #1e3a5f; font-size: 14px; font-weight: 800; }
+      .warn { fill: #fef3c7; stroke: #d97706; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="390" height="2380"/>
+
+  <!-- 0. Шапка -->
+  <rect class="sec" x="0" y="0" width="390" height="56"/>
+  <text x="16" y="34" font-size="15" font-weight="800" fill="#1e3a5f">ДОКТОР АРТУР</text>
+  <rect class="ph" x="338" y="14" width="36" height="28" rx="6"/>
+  <line x1="345" y1="23" x2="367" y2="23" stroke="#64748b" stroke-width="2"/>
+  <line x1="345" y1="29" x2="367" y2="29" stroke="#64748b" stroke-width="2"/>
+  <line x1="345" y1="35" x2="367" y2="35" stroke="#64748b" stroke-width="2"/>
+
+  <!-- 1. Hero -->
+  <rect class="sec" x="0" y="56" width="390" height="300"/>
+  <text class="muted" x="16" y="86">1 · HERO</text>
+  <text class="h1" x="16" y="128">Мануальная</text>
+  <text class="h1" x="16" y="164">терапия</text>
+  <rect class="line" x="16" y="186" width="320" height="10" rx="5"/>
+  <rect class="line" x="16" y="204" width="250" height="10" rx="5"/>
+  <rect class="accent" x="16" y="232" width="358" height="52" rx="12"/>
+  <text class="btn-t" x="195" y="264" text-anchor="middle">Записаться</text>
+  <text class="muted" x="195" y="312" text-anchor="middle">@dr.arthur_manuall · 15,9 тыс. подписчиков</text>
+  <text class="muted" x="195" y="336" text-anchor="middle">Брест · очный осмотр и онлайн</text>
+
+  <!-- 2. Как это работает -->
+  <rect class="sec" x="0" y="372" width="390" height="210"/>
+  <text class="muted" x="16" y="400">2 · КАК ЭТО РАБОТАЕТ</text>
+  <text class="title" x="16" y="432">Как это работает</text>
+  <circle class="ph" cx="60" cy="490" r="24"/>
+  <text class="num" x="60" y="496" text-anchor="middle">1</text>
+  <circle class="ph" cx="195" cy="490" r="24"/>
+  <text class="num" x="195" y="496" text-anchor="middle">2</text>
+  <circle class="ph" cx="330" cy="490" r="24"/>
+  <text class="num" x="330" y="496" text-anchor="middle">3</text>
+  <line x1="84" y1="490" x2="171" y2="490" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="219" y1="490" x2="306" y2="490" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect class="line" x="30" y="530" width="60" height="8" rx="4"/>
+  <rect class="line" x="165" y="530" width="60" height="8" rx="4"/>
+  <rect class="line" x="300" y="530" width="60" height="8" rx="4"/>
+  <rect class="line" x="36" y="546" width="48" height="8" rx="4"/>
+  <rect class="line" x="171" y="546" width="48" height="8" rx="4"/>
+  <rect class="line" x="306" y="546" width="48" height="8" rx="4"/>
+
+  <!-- 3. Где болит? -->
+  <rect class="sec" x="0" y="598" width="390" height="370"/>
+  <text class="muted" x="16" y="626">3 · ГДЕ БОЛИТ?</text>
+  <text class="title" x="16" y="658">Где болит?</text>
+  <!-- силуэты тела -->
+  <rect class="ph" x="16" y="678" width="120" height="240" rx="12"/>
+  <circle cx="50" cy="716" r="14" fill="#cbd5e1"/>
+  <rect x="32" y="734" width="36" height="70" rx="14" fill="#cbd5e1"/>
+  <rect x="24" y="742" width="10" height="54" rx="5" fill="#cbd5e1"/>
+  <rect x="66" y="742" width="10" height="54" rx="5" fill="#cbd5e1"/>
+  <rect x="34" y="806" width="13" height="66" rx="6" fill="#cbd5e1"/>
+  <rect x="53" y="806" width="13" height="66" rx="6" fill="#cbd5e1"/>
+  <circle cx="102" cy="716" r="14" fill="#cbd5e1"/>
+  <rect x="84" y="734" width="36" height="70" rx="14" fill="#cbd5e1"/>
+  <rect x="76" y="742" width="10" height="54" rx="5" fill="#cbd5e1"/>
+  <rect x="118" y="742" width="10" height="54" rx="5" fill="#cbd5e1"/>
+  <rect x="86" y="806" width="13" height="66" rx="6" fill="#cbd5e1"/>
+  <rect x="105" y="806" width="13" height="66" rx="6" fill="#cbd5e1"/>
+  <text class="muted" x="76" y="896" text-anchor="middle">спереди / сзади</text>
+  <!-- кнопки зон -->
+  <rect class="zone" x="156" y="678" width="218" height="52" rx="12"/>
+  <text class="zone-t" x="172" y="709">Шея и плечи</text>
+  <rect class="zone" x="156" y="740" width="218" height="52" rx="12"/>
+  <text class="zone-t" x="172" y="771">Спина</text>
+  <text class="muted" x="360" y="771" text-anchor="end">грыжа · протрузия</text>
+  <rect class="zone" x="156" y="802" width="218" height="52" rx="12"/>
+  <text class="zone-t" x="172" y="833">Колени</text>
+  <rect class="zone" x="156" y="864" width="218" height="52" rx="12"/>
+  <text class="zone-t" x="172" y="895">Стопы и таз</text>
+  <!-- карточка упражнений -->
+  <rect class="ph" x="16" y="912" width="358" height="42" rx="10"/>
+  <text class="lbl" x="30" y="938">Карточка зоны: 5 упражнений · метка «демо»</text>
+
+  <!-- 4. Мини-анкета -->
+  <rect class="sec" x="0" y="984" width="390" height="260"/>
+  <text class="muted" x="16" y="1012">4 · МИНИ-АНКЕТА (ИМТ)</text>
+  <text class="title" x="16" y="1044">Мини-анкета</text>
+  <rect class="ph" x="16" y="1060" width="171" height="44" rx="10"/>
+  <text class="lbl" x="28" y="1087">Пол</text>
+  <rect class="ph" x="203" y="1060" width="171" height="44" rx="10"/>
+  <text class="lbl" x="215" y="1087">Возраст</text>
+  <rect class="ph" x="16" y="1114" width="171" height="44" rx="10"/>
+  <text class="lbl" x="28" y="1141">Рост, см</text>
+  <rect class="ph" x="203" y="1114" width="171" height="44" rx="10"/>
+  <text class="lbl" x="215" y="1141">Вес, кг</text>
+  <rect class="ph" x="16" y="1168" width="358" height="44" rx="10"/>
+  <text class="lbl" x="28" y="1195">Уровень подготовки</text>
+  <rect x="16" y="1222" width="358" height="8" rx="4" class="line"/>
+
+  <!-- 5. Тарифы -->
+  <rect class="sec" x="0" y="1260" width="390" height="330"/>
+  <text class="muted" x="16" y="1288">5 · ТАРИФЫ</text>
+  <text class="title" x="16" y="1320">Тарифы</text>
+  <rect class="zone" x="16" y="1338" width="358" height="104" rx="14"/>
+  <text class="zone-t" x="32" y="1368" font-size="15">Осмотр + PDF-программа</text>
+  <text class="muted" x="32" y="1388">очный осмотр · консультация · комплекс упражнений</text>
+  <text class="zone-t" x="32" y="1422">от 000 BYN</text>
+  <rect class="accent" x="278" y="1396" width="84" height="32" rx="8"/>
+  <text class="btn-t" x="320" y="1417" text-anchor="middle" font-size="12">Выбрать</text>
+  <rect class="zone" x="16" y="1452" width="358" height="104" rx="14"/>
+  <text class="zone-t" x="32" y="1482" font-size="15">Кабинет</text>
+  <text class="muted" x="32" y="1502">созвон · комплекс упражнений · коррекция раз в 2 недели</text>
+  <text class="zone-t" x="32" y="1536">от 000 BYN</text>
+  <rect class="accent" x="278" y="1510" width="84" height="32" rx="8"/>
+  <text class="btn-t" x="320" y="1531" text-anchor="middle" font-size="12">Выбрать</text>
+  <text class="muted" x="195" y="1578" text-anchor="middle">Оплата: наличными или картой</text>
+
+  <!-- 6. Доверие / Instagram -->
+  <rect class="sec" x="0" y="1606" width="390" height="200"/>
+  <text class="muted" x="16" y="1634">6 · ДОВЕРИЕ / INSTAGRAM</text>
+  <text class="title" x="16" y="1666">Отзывы и Instagram</text>
+  <rect class="ph" x="16" y="1684" width="108" height="80" rx="10"/>
+  <rect class="ph" x="141" y="1684" width="108" height="80" rx="10"/>
+  <rect class="ph" x="266" y="1684" width="108" height="80" rx="10"/>
+  <text class="muted" x="70" y="1729" text-anchor="middle">фото</text>
+  <text class="muted" x="195" y="1729" text-anchor="middle">отзыв</text>
+  <text class="muted" x="320" y="1729" text-anchor="middle">фото</text>
+  <text class="muted" x="195" y="1790" text-anchor="middle">@dr.arthur_manuall →</text>
+
+  <!-- 7. FAQ + дисклеймер -->
+  <rect class="sec" x="0" y="1822" width="390" height="260"/>
+  <text class="muted" x="16" y="1850">7 · FAQ + ДИСКЛЕЙМЕР</text>
+  <text class="title" x="16" y="1882">Частые вопросы</text>
+  <rect class="ph" x="16" y="1898" width="358" height="36" rx="8"/>
+  <text class="lbl" x="30" y="1921">▸ Вопрос 1</text>
+  <rect class="ph" x="16" y="1940" width="358" height="36" rx="8"/>
+  <text class="lbl" x="30" y="1963">▸ Вопрос 2</text>
+  <rect class="ph" x="16" y="1982" width="358" height="36" rx="8"/>
+  <text class="lbl" x="30" y="2005">▸ Вопрос 3</text>
+  <rect class="warn" x="16" y="2030" width="358" height="40" rx="8"/>
+  <text class="lbl" x="30" y="2048" font-size="11" fill="#92400e">⚠ Материалы носят ознакомительный характер,</text>
+  <text class="lbl" x="30" y="2062" font-size="11" fill="#92400e">не являются медицинской рекомендацией…</text>
+
+  <!-- 8. Заявка -->
+  <rect class="sec" x="0" y="2098" width="390" height="190"/>
+  <text class="muted" x="16" y="2126">8 · ФОРМА ЗАЯВКИ</text>
+  <text class="title" x="16" y="2158">Оставить заявку</text>
+  <rect class="ph" x="16" y="2172" width="358" height="40" rx="10"/>
+  <text class="lbl" x="28" y="2197">Имя</text>
+  <rect class="ph" x="16" y="2220" width="358" height="40" rx="10"/>
+  <text class="lbl" x="28" y="2245">Телефон</text>
+  <rect class="accent" x="16" y="2268" width="358" height="10" rx="5" fill="#1e3a5f"/>
+  <text class="btn-t" x="195" y="2294" text-anchor="middle" font-size="12">[ Отправить ] → «Заявка уйдёт в Telegram»</text>
+
+  <!-- 9. Футер -->
+  <rect class="dark" x="0" y="2304" width="390" height="76"/>
+  <text x="16" y="2334" fill="#cbd5e1" font-size="12">Доктор Артур · Брест</text>
+  <text x="16" y="2354" fill="#94a3b8" font-size="11">Контакты · Instagram · © 2026</text>
+  <text x="374" y="2334" fill="#94a3b8" font-size="11" text-anchor="end">9 · FOOTER</text>
+</svg>
